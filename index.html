@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qianqian Yang</title>
+  <meta name="description" content="Qianqian Yang, Ph.D. student in Mechanical Engineering at Carnegie Mellon University. Dexterous manipulation, visual–tactile learning, robot perception and SLAM.">
+  <link rel="icon" href="/images/favicon.ico">
+  <style>
+    :root { --text:#1a1a1a; --muted:#5f6368; --link:#1772d0; --hl:#fff8e1; --line:#e6e6e6; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#fff; color:var(--text);
+      font-family:"Lato","Helvetica Neue",Helvetica,Arial,sans-serif; font-size:15px; line-height:1.55; }
+    a { color:var(--link); text-decoration:none; }
+    a:hover { color:#f09228; }
+    .wrap { max-width:860px; margin:0 auto; padding:28px 20px 40px; }
+    .hero { display:flex; gap:32px; align-items:center; }
+    .hero .text { flex:1; }
+    .name { font-size:32px; text-align:center; margin:0 0 14px; font-weight:400; }
+    .hero p { margin:0 0 12px; }
+    .links { text-align:center; margin-top:16px; }
+    .links a { margin:0 4px; }
+    .avatar { width:220px; height:220px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+    h2 { font-size:21px; font-weight:400; margin:36px 0 10px; }
+    .news { list-style:none; padding:0; margin:0; }
+    .news li { display:flex; gap:14px; padding:3px 0; }
+    .news .d { color:var(--muted); min-width:72px; }
+    .item { display:flex; gap:22px; padding:16px 10px; border-radius:6px; }
+    .item .fig { width:200px; flex-shrink:0; }
+    .item .fig img, .item .fig video { width:100%; border-radius:4px; display:block; }
+    .item .body { flex:1; }
+    .title { font-weight:700; font-size:15.5px; color:var(--text); }
+    a.title:hover { color:#f09228; }
+    .authors { margin:3px 0; }
+    .me { font-weight:700; }
+    .venue { font-style:italic; }
+    .btns { margin-top:4px; }
+    .btns a + a::before { content:"/"; color:var(--muted); margin:0 6px; }
+    .desc { margin:6px 0 0; color:#333; }
+    .note { color:var(--muted); font-size:13px; }
+    .edu { display:grid; grid-template-columns:1fr auto; row-gap:4px; }
+    .edu .t { color:var(--muted); text-align:right; }
+    footer { margin-top:40px; text-align:right; color:var(--muted); font-size:12.5px; }
+    @media (max-width:640px) {
+      .hero { flex-direction:column-reverse; }
+      .item { flex-direction:column; }
+      .item .fig { width:100%; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <div class="text">
+      <h1 class="name">Qianqian Yang</h1>
+      <p>I am a first-year Ph.D. student in Mechanical Engineering at
+        <a href="https://www.cmu.edu/">Carnegie Mellon University</a>, advised by
+        <a href="https://www.meche.engineering.cmu.edu/directory/bios/shimada-kenji.html">Prof. Kenji Shimada</a> in
+        <a href="https://cerlab.cmu.edu/">CERLAB</a>.</p>
+      <p>I work on <b>dexterous, contact-rich manipulation</b>: learning visual–tactile models from egocentric human video and
+        bringing touch into robot policies. I also build <b>perception systems</b> for robots and wearable capture,
+        including LiDAR and visual–inertial SLAM and dense mapping.</p>
+      <p>Before my Ph.D., I received my M.S. (Research) in Mechanical Engineering from CMU <a href="https://cerlab.cmu.edu/">CERLAB</a> and my B.Eng. in Mechanical
+        Engineering from <a href="https://www.ucl.ac.uk/">University College London</a>, where I worked in the
+        <a href="https://frl-ucl.github.io/">Field Robotics &amp; Learning Lab</a>.</p>
+      <p class="links">
+        <a href="mailto:qianqiay@andrew.cmu.edu">Email</a> /
+        <a href="/files/Resume_Qianqian_Yang.pdf">CV</a> /
+        <a href="https://scholar.google.com/citations?user=fmsrSk8AAAAJ">Google Scholar</a> /
+        <a href="https://github.com/YvonneoO">GitHub</a> /
+        <a href="https://www.linkedin.com/in/qianqian-yang-b06591200">LinkedIn</a>
+      </p>
+    </div>
+    <img class="avatar" src="/images/home/avatar.jpg" alt="Qianqian Yang">
+  </section>
+
+  <h2>News</h2>
+  <ul class="news">
+    <li><span class="d">Oct 2026</span><span><a href="https://arxiv.org/abs/2610.22932">Ego2Contact</a> is on arXiv.</span></li>
+    <li><span class="d">Oct 2026</span><span><a href="https://touch-scale.github.io/">TouchScale</a>, 500 hours of human vision and touch, is released.</span></li>
+    <li><span class="d">Aug 2026</span><span>Started my Ph.D. at CMU.</span></li>
+    <li><span class="d">2025</span><span>Our semantic exploration and dense mapping paper is published in <i>IEEE RA-L</i>.</span></li>
+  </ul>
+
+  <h2>Publications</h2>
+  <p class="note">* equal contribution</p>
+
+  <div class="item">
+    <div class="fig"><img loading="lazy" src="/images/home/ego2contact.jpg" alt="Ego2Contact teaser"></div>
+    <div class="body">
+      <a class="title" href="https://yvonneoo.github.io/ego2contact-project-page2/">Ego2Contact: Predicting Touch from Egocentric Human Video for Contact-Rich Robot Manipulation</a>
+      <div class="authors"><span class="me">Qianqian Yang</span>, Dayou Li, Bangya Liu, Zihao Zhu, Nuo Chen, Siyuan Xu, Hezhen Hu, Chen Yu,
+        Rebecca Friesen, Minghui Zheng, Cynthia Hipwell, Xiaoning Qian, Kenji Shimada, Zhiwen Fan</div>
+      <div><span class="venue">arXiv</span>, 2026</div>
+      <div class="btns"><a href="https://yvonneoo.github.io/ego2contact-project-page2/">project page</a><a href="https://arxiv.org/abs/2610.22932">arXiv</a><a href="/files/ego2contact_30s.mp4">video</a></div>
+      <p class="desc">A visual–tactile predictor learned from human egocentric video, mapped to robot hands through a shared anatomical hand grid,
+        and used as touch input for RL in simulation and VTLA post-training on real dexterous hands.</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="fig"><img loading="lazy" src="/images/home/touchscale.jpg" alt="TouchScale teaser"></div>
+    <div class="body">
+      <a class="title" href="https://touch-scale.github.io/">TouchScale: 500 Hours of Human Vision and Touch for Visual–Tactile Learning</a>
+      <div class="authors">Dayou Li*, Hao Wang*, <span class="me">Qianqian Yang*</span>, Zihao Zhu*, Haoquan Fang, Ziyao Zeng, Yan Han, Zihan Wang,
+        Yan Wang, Baoru Huang, Dilin Wang, Kenji Shimada, Yiyue Luo, Manling Li, Teresa Lv, Mustafa Mukadam, Rakesh Ranjan,
+        Ruohan Zhang, Qi He, Changliu Liu, Xu Chen, Marco Pavone, Bangya Liu, Jiachen Li, Masayoshi Tomizuka, Zhiwen Fan</div>
+      <div><span class="venue">arXiv</span>, 2026</div>
+      <div class="btns"><a href="https://touch-scale.github.io/">project page</a><a href="https://arxiv.org/abs/2610.10288">arXiv</a><a href="https://github.com/phai-lab/touchscale">code</a><a href="https://huggingface.co/datasets/2077AIDataFoundation/TouchScale">dataset</a></div>
+      <p class="desc">500 hours of egocentric human video with bimanual tactile gloves; tactile mid-training improves real-robot success
+        from 22.5% to 57.5% across four contact-rich tasks.</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="fig"><img loading="lazy" src="/images/home/semexp.jpg" alt="Real-world semantic exploration with Spot in a lobby"></div>
+    <div class="body">
+      <a class="title" href="https://ieeexplore.ieee.org/document/11159179">Semantic Exploration and Dense Mapping of Complex Environments Using Ground Robot with Panoramic LiDAR-Camera Fusion</a>
+      <div class="authors">Xiaoyang Zhan, Shixin Zhou, <span class="me">Qianqian Yang</span>, Yixuan Zhao, Hao Liu, Srinivas Chowdary Ramineni, Kenji Shimada</div>
+      <div><span class="venue">IEEE Robotics and Automation Letters (RA-L)</span>, 2025</div>
+      <div class="btns"><a href="https://ieeexplore.ieee.org/document/11159179">paper</a><a href="https://youtu.be/p6s3XRHefNk">video</a></div>
+      <p class="desc">Autonomous semantic exploration on a quadruped with panoramic LiDAR–camera fusion for object-level dense reconstruction.</p>
+    </div>
+  </div>
+
+  <h2>Systems &amp; Projects</h2>
+
+  <div class="item">
+    <div class="fig"><video src="/images/home/wearable360.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Wearable 360° capture setup and a dense construction-site map"></video></div>
+    <div class="body">
+      <span class="title">Wearable 360° Egocentric Data Collection System</span>
+      <div class="note">CERLAB, CMU · 2026–present</div>
+      <p class="desc">A helmet-mounted Insta360 system with camera–IMU calibration for egocentric data collection, with online
+        visual–inertial localization and dense mapping to recover camera poses and scene geometry.</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="fig"><img loading="lazy" src="/images/home/multirobot.jpg" alt="UAV–UGV exploration in Isaac Sim"></div>
+    <div class="body">
+      <a class="title" href="/portfolio/htg_exploration/">Heterogeneous Multi-Robot Exploration</a>
+      <div class="note">CERLAB, CMU · 2025–2026</div>
+      <p class="desc">UAV–UGV exploration in Isaac Sim with a shared heterogeneous topological graph and Voronoi-based coordination;
+        LiDAR–inertial mapping deployed on a UGV platform.</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="fig"><img loading="lazy" src="/images/home/spot.jpg" alt="Spot construction progress monitoring"></div>
+    <div class="body">
+      <a class="title" href="/portfolio/spot_window_frame_demo/">LiDAR-Based Construction Progress Monitoring with Spot</a>
+      <div class="note">CERLAB, CMU · 2024</div>
+      <p class="desc">Semantic exploration and progress tracking on the Spot quadruped in mock construction environments.</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="fig"><img loading="lazy" src="/images/home/vrx.jpg" alt="VRX 2023"></div>
+    <div class="body">
+      <a class="title" href="/portfolio/2023vrx/">Virtual RobotX Competition 2023</a>
+      <div class="note">FRL, UCL · 2023</div>
+      <p class="desc">Autonomous surface vehicle tasks in simulation; containerized ROS 2 stack and acoustic perception.</p>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="fig"><img loading="lazy" src="/images/home/uavslam.jpg" alt="UAV visual SLAM"></div>
+    <div class="body">
+      <a class="title" href="/portfolio/uav_visual_slam/">UAV Indoor Visual SLAM</a>
+      <div class="note">FRL, UCL · 2022–2023</div>
+      <p class="desc">Fiducial-based and ORB-SLAM3 visual SLAM on a DJI Tello drone, with trajectory generation in Gazebo.</p>
+    </div>
+  </div>
+
+  <h2>Education</h2>
+  <div class="edu">
+    <div><b>Carnegie Mellon University</b>, Ph.D. in Mechanical Engineering</div><div class="t">2026–present</div>
+    <div><b>Carnegie Mellon University</b>, M.S. in Mechanical Engineering – Research</div><div class="t">2023–2025</div>
+    <div><b>University College London</b>, B.Eng. in Mechanical Engineering, First Class Honours</div><div class="t">2020–2023</div>
+  </div>
+
+  <footer>Website design adapted from <a href="https://jonbarron.info/">Jon Barron</a>.</footer>
+</div>
+</body>
+</html>
